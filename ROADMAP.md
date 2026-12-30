@@ -8,7 +8,8 @@
 - [x] Add functional-group motifs, cubic cell packing, and monoprotic acid charge balance.
 - [x] Add coupled diprotic equilibrium and correlated uncertainty propagation.
 - [x] Add independent measurement uncertainty budget.
-- [ ] Extend chemistry with multicomponent equilibria and full uncertainty budgets.
+- [x] Add ideal mixed monoprotic charge balance and reduced pair potential.
+- [ ] Extend chemistry with activity corrections, full uncertainty budgets and descriptor validation.
 - [x] Add Newtonian orbital mechanics and conservation tests.
 - [x] Add 1D collisions and finite-difference wave propagation.
 - [x] Add point-charge electrostatics and reversible adiabatic processes.

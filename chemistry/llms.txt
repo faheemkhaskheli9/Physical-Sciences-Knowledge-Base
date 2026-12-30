@@ -30,3 +30,5 @@ Draft educational references; not laboratory protocols.
 - [Grouped molecular benchmark splits](computational/grouped-benchmark-split.md) — benchmark split; leakage; grouped validation; reproducibility
 - [Quantum particle in an infinite well](computational/quantum-infinite-well.md) — quantum; particle in a box; wavefunction; energy levels
 - [Independent measurement uncertainty budget](analytical/uncertainty-budget.md) — uncertainty budget; Type A; Type B; sensitivity coefficient; standard uncertainty
+- [Coupled ideal monoprotic equilibria](physical/mixed-monoprotic-equilibrium.md) — multicomponent equilibrium; monoprotic; charge balance; bisection
+- [Reduced Lennard-Jones pair potential](computational/lennard-jones-potential.md) — molecular mechanics; reduced units; potential energy; force

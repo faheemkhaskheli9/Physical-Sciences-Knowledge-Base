@@ -8,12 +8,14 @@
 - [x] Add monoprotic acid charge-balance equilibrium with water autoionization.
 - [x] Add diprotic coupled equilibrium and correlated linear uncertainty propagation.
 - [x] Add an independent Type A/Type B uncertainty budget example.
-- [ ] Expand general chemistry: mixtures with multiple coupled species and complete uncertainty budgets.
+- [x] Add a normalized mixed monoprotic equilibrium model.
+- [ ] Extend to nonideal activity models and complete uncertainty budgets.
 - [x] Add tetrahedral chirality and octahedral coordination geometry demonstrations.
 - [x] Add explicit functional-group motifs and ideal cubic unit-cell geometry.
 - [ ] Expand organic and inorganic: broader functional-group classification, crystal defects and solid-state bonding.
 - [ ] Expand analytical and environmental chemistry, water quality and sustainability; distinguish regulatory thresholds from general chemistry.
 - [x] Add toy molecular graph descriptors, grouped benchmark splits and quantum infinite-well basics.
-- [ ] Extend computational chemistry with real descriptor validation, uncertainty and simulation methods.
+- [x] Add reduced Lennard-Jones pair energy and force.
+- [ ] Extend computational chemistry with descriptor validation, uncertainty and trajectory simulations.
 - [ ] Add source-record-level references to individual claims and independent review before promoting drafts.
 - [ ] Extend search evaluation and source/link freshness checks.

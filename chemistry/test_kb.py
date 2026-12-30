@@ -35,7 +35,9 @@ class KnowledgeBaseTests(unittest.TestCase):
                                 ("molecular graph topology descriptors", "molecular-graph-descriptors"),
                                 ("grouped molecular benchmark splits", "grouped-benchmark-split"),
                                 ("quantum particle infinite well", "quantum-infinite-well"),
-                                ("independent measurement uncertainty budget", "uncertainty-budget")]:
+                                ("independent measurement uncertainty budget", "uncertainty-budget"),
+                                ("coupled ideal monoprotic equilibria", "mixed-monoprotic-equilibrium"),
+                                ("reduced Lennard Jones pair potential", "lennard-jones-potential")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])
