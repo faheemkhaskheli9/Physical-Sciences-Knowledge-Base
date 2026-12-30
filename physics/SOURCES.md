@@ -5,3 +5,5 @@
 - [OpenStax University Physics Vol. 1, Ch. 13 equations](https://openstax.org/books/university-physics-volume-1/pages/13-key-equations) — Newtonian gravitational model; checked 2026-12-30.
 - [OpenStax University Physics §9.4](https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions) — Momentum and one-dimensional collisions; checked 2026-12-30.
 - [OpenStax University Physics §16.2](https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves) — Wave propagation on a fixed string; checked 2026-12-30.
+- [OpenStax University Physics Vol. 2 §5.3](https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law) — Electrostatic fields and superposition; checked 2026-12-30.
+- [OpenStax University Physics Vol. 2 Ch. 3](https://openstax.org/books/university-physics-volume-2/pages/3-summary) — Reversible adiabatic ideal-gas process; checked 2026-12-30.
