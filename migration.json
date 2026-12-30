@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "domains": [
+    {
+      "domain": "chemistry",
+      "source_repository": "faheemkhaskheli9/Chemistry-Knowledge-Base",
+      "source_commit": "53748b47d938b0a786893c3adfd7fdfb12e45a25",
+      "files": 25,
+      "status": "imported"
+    },
+    {
+      "domain": "physics",
+      "status": "planned",
+      "note": "Physics source was empty and renamed to KnowledgeBase."
+    },
+    {
+      "domain": "astronomy",
+      "status": "planned",
+      "note": "Planned domain."
+    },
+    {
+      "domain": "earth-science",
+      "status": "planned",
+      "note": "Planned domain."
+    },
+    {
+      "domain": "materials-science",
+      "status": "planned",
+      "note": "Planned domain."
+    }
+  ]
+}
