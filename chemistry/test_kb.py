@@ -23,7 +23,10 @@ class KnowledgeBaseTests(unittest.TestCase):
                                 ("SMILES descriptor molecular", "molecular-data-and-modeling"),
                                 ("vapor pressure phase transitions", "phase-transitions"),
                                 ("equilibrium calculations", "equilibrium-calculations"),
-                                ("repeatability standard uncertainty", "measurement-uncertainty")]:
+                                ("repeatability standard uncertainty", "measurement-uncertainty"),
+                                ("Margules nonideal solutions", "nonideal-solutions"),
+                                ("tetrahedral chirality", "stereochemistry"),
+                                ("octahedral coordination geometric isomerism", "coordination-geometries")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])

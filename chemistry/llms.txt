@@ -18,3 +18,6 @@ Draft educational references; not laboratory protocols.
 - [Phase transitions and vapor pressure](physical/phase-transitions.md) — vapor pressure; phase behavior; Clausius-Clapeyron
 - [Equilibrium calculations](physical/equilibrium-calculations.md) — equilibrium constant; mass balance; reaction quotient; ICE
 - [Repeatability and standard uncertainty](analytical/measurement-uncertainty.md) — Type A; standard error; precision; measurement uncertainty; Monte Carlo
+- [Nonideal binary solutions](physical/nonideal-solutions.md) — activity coefficient; Margules; Raoult law
+- [Stereochemistry and tetrahedral chirality](organic/stereochemistry.md) — chirality; stereoisomers; enantiomers; handedness
+- [Octahedral coordination geometry and cis/trans isomers](inorganic/coordination-geometries.md) — coordination; ligands; octahedral; geometric isomerism
