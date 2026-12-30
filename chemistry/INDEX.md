@@ -15,3 +15,6 @@ All topics are draft study notes.
 - [Molecular data and modeling](computational/molecular-data-and-modeling.md) — SMILES InChI PubChem NIST molecular descriptors quantum chemistry molecular dynamics uncertainty
 - [Chemical research safety](safety/research-safety.md) — hazard risk SDS GHS RAMP laboratory safety exposure
 - [Ideal gases and pressure-volume relationships](physical/ideal-gases.md) — ideal gas law pressure volume temperature Boyle Charles
+- [Phase transitions and vapor pressure](physical/phase-transitions.md) — vapor pressure; phase behavior; Clausius-Clapeyron
+- [Equilibrium calculations](physical/equilibrium-calculations.md) — equilibrium constant; mass balance; reaction quotient; ICE
+- [Repeatability and standard uncertainty](analytical/measurement-uncertainty.md) — Type A; standard error; precision; measurement uncertainty; Monte Carlo

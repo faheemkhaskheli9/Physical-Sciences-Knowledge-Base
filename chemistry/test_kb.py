@@ -20,7 +20,10 @@ class KnowledgeBaseTests(unittest.TestCase):
         for query, expected in [("stoichiometry molar concentration", "stoichiometry-and-solutions"),
                                 ("spectroscopy calibration", "measurement-and-spectroscopy"),
                                 ("RAMP hazard SDS", "research-safety"),
-                                ("SMILES descriptor molecular", "molecular-data-and-modeling")]:
+                                ("SMILES descriptor molecular", "molecular-data-and-modeling"),
+                                ("vapor pressure phase transitions", "phase-transitions"),
+                                ("equilibrium calculations", "equilibrium-calculations"),
+                                ("repeatability standard uncertainty", "measurement-uncertainty")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])
