@@ -7,7 +7,8 @@
 - [x] Add nonideal solutions, stereochemistry and coordination geometry.
 - [x] Add functional-group motifs, cubic cell packing, and monoprotic acid charge balance.
 - [x] Add coupled diprotic equilibrium and correlated uncertainty propagation.
-- [ ] Extend chemistry with multicomponent equilibria and complete uncertainty budgets.
+- [x] Add independent measurement uncertainty budget.
+- [ ] Extend chemistry with multicomponent equilibria and full uncertainty budgets.
 - [x] Add Newtonian orbital mechanics and conservation tests.
 - [x] Add 1D collisions and finite-difference wave propagation.
 - [x] Add point-charge electrostatics and reversible adiabatic processes.
@@ -18,5 +19,6 @@
 - [x] Start astronomy with Keplerian orbits and stellar scaling.
 - [x] Start Earth science with planetary energy balance.
 - [x] Start materials science with expansion and diffusion; expand Earth science with hydrostatic atmosphere.
-- [ ] Extend materials with crystal defects, astronomy with observational models and Earth science with climate dynamics.
+- [x] Add dilute vacancy equilibrium, stellar parallax and transient climate energy balance.
+- [ ] Extend materials with dislocations, astronomy with photometry and Earth science with coupled climate models.
 - [ ] Independently review draft topics and numerical models.

@@ -29,3 +29,4 @@ Draft educational references; not laboratory protocols.
 - [Molecular graph topology descriptors](computational/molecular-graph-descriptors.md) — molecular graph; descriptor; topology; degree; cycle rank
 - [Grouped molecular benchmark splits](computational/grouped-benchmark-split.md) — benchmark split; leakage; grouped validation; reproducibility
 - [Quantum particle in an infinite well](computational/quantum-infinite-well.md) — quantum; particle in a box; wavefunction; energy levels
+- [Independent measurement uncertainty budget](analytical/uncertainty-budget.md) — uncertainty budget; Type A; Type B; sensitivity coefficient; standard uncertainty

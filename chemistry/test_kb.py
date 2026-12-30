@@ -34,7 +34,8 @@ class KnowledgeBaseTests(unittest.TestCase):
                                 ("correlated combined uncertainty covariance", "combined-uncertainty"),
                                 ("molecular graph topology descriptors", "molecular-graph-descriptors"),
                                 ("grouped molecular benchmark splits", "grouped-benchmark-split"),
-                                ("quantum particle infinite well", "quantum-infinite-well")]:
+                                ("quantum particle infinite well", "quantum-infinite-well"),
+                                ("independent measurement uncertainty budget", "uncertainty-budget")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])

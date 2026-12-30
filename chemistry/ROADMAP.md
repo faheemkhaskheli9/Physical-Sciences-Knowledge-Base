@@ -7,6 +7,7 @@
 - [x] Add nonideal binary solutions with symmetric Margules activity model.
 - [x] Add monoprotic acid charge-balance equilibrium with water autoionization.
 - [x] Add diprotic coupled equilibrium and correlated linear uncertainty propagation.
+- [x] Add an independent Type A/Type B uncertainty budget example.
 - [ ] Expand general chemistry: mixtures with multiple coupled species and complete uncertainty budgets.
 - [x] Add tetrahedral chirality and octahedral coordination geometry demonstrations.
 - [x] Add explicit functional-group motifs and ideal cubic unit-cell geometry.
