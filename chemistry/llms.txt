@@ -21,3 +21,6 @@ Draft educational references; not laboratory protocols.
 - [Nonideal binary solutions](physical/nonideal-solutions.md) — activity coefficient; Margules; Raoult law
 - [Stereochemistry and tetrahedral chirality](organic/stereochemistry.md) — chirality; stereoisomers; enantiomers; handedness
 - [Octahedral coordination geometry and cis/trans isomers](inorganic/coordination-geometries.md) — coordination; ligands; octahedral; geometric isomerism
+- [Functional groups and molecular graph motifs](organic/functional-groups.md) — functional groups; carbonyl; hydroxyl; alkene; molecular graph
+- [Cubic crystalline unit cells and packing fraction](inorganic/cubic-unit-cells.md) — crystal lattice; simple cubic; BCC; FCC; packing fraction
+- [Monoprotic acid equilibrium and charge balance](physical/monoprotic-acid-equilibrium.md) — acid equilibrium; charge balance; hydronium; Ka; water autoionization

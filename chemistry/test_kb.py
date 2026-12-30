@@ -26,7 +26,10 @@ class KnowledgeBaseTests(unittest.TestCase):
                                 ("repeatability standard uncertainty", "measurement-uncertainty"),
                                 ("Margules nonideal solutions", "nonideal-solutions"),
                                 ("tetrahedral chirality", "stereochemistry"),
-                                ("octahedral coordination geometric isomerism", "coordination-geometries")]:
+                                ("octahedral coordination geometric isomerism", "coordination-geometries"),
+                                ("functional groups molecular graph motifs", "functional-groups"),
+                                ("cubic unit cells packing fraction", "cubic-unit-cells"),
+                                ("monoprotic acid charge balance", "monoprotic-acid-equilibrium")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])
