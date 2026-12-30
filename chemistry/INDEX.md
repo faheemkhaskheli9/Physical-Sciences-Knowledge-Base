@@ -14,3 +14,4 @@ All topics are draft study notes.
 - [Biomolecules and enzymes](biochemistry/biomolecules-and-enzymes.md) — protein carbohydrate lipid nucleic acid enzyme Michaelis Menten
 - [Molecular data and modeling](computational/molecular-data-and-modeling.md) — SMILES InChI PubChem NIST molecular descriptors quantum chemistry molecular dynamics uncertainty
 - [Chemical research safety](safety/research-safety.md) — hazard risk SDS GHS RAMP laboratory safety exposure
+- [Ideal gases and pressure-volume relationships](physical/ideal-gases.md) — ideal gas law pressure volume temperature Boyle Charles
