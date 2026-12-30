@@ -7,3 +7,4 @@
 - [OpenStax University Physics §16.2](https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves) — Wave propagation on a fixed string; checked 2026-12-30.
 - [OpenStax University Physics Vol. 2 §5.3](https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law) — Electrostatic fields and superposition; checked 2026-12-30.
 - [OpenStax University Physics Vol. 2 Ch. 3](https://openstax.org/books/university-physics-volume-2/pages/3-summary) — Reversible adiabatic ideal-gas process; checked 2026-12-30.
+- [OpenStax University Physics Vol. 2 §11.3](https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field) — Charged particle motion in a uniform magnetic field; checked 2026-12-30.

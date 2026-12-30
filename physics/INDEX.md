@@ -6,3 +6,4 @@
 - [Wave propagation on a fixed string](topics/wave-propagation.md) — wave equation; finite differences; CFL; standing wave
 - [Electrostatic fields and superposition](topics/electrostatic-fields.md) — Coulomb law; electric field; point charges; superposition
 - [Reversible adiabatic ideal-gas process](topics/adiabatic-processes.md) — thermodynamics; adiabatic; pressure volume; first law
+- [Charged particle motion in a uniform magnetic field](topics/magnetic-particle-motion.md) — Lorentz force; magnetic field; circular motion; gyrofrequency
