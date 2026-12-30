@@ -29,7 +29,9 @@ class KnowledgeBaseTests(unittest.TestCase):
                                 ("octahedral coordination geometric isomerism", "coordination-geometries"),
                                 ("functional groups molecular graph motifs", "functional-groups"),
                                 ("cubic unit cells packing fraction", "cubic-unit-cells"),
-                                ("monoprotic acid charge balance", "monoprotic-acid-equilibrium")]:
+                                ("monoprotic acid charge balance", "monoprotic-acid-equilibrium"),
+                                ("diprotic coupled equilibrium", "diprotic-equilibrium"),
+                                ("correlated combined uncertainty covariance", "combined-uncertainty")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])

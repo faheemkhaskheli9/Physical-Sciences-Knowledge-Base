@@ -24,3 +24,5 @@ Draft educational references; not laboratory protocols.
 - [Functional groups and molecular graph motifs](organic/functional-groups.md) — functional groups; carbonyl; hydroxyl; alkene; molecular graph
 - [Cubic crystalline unit cells and packing fraction](inorganic/cubic-unit-cells.md) — crystal lattice; simple cubic; BCC; FCC; packing fraction
 - [Monoprotic acid equilibrium and charge balance](physical/monoprotic-acid-equilibrium.md) — acid equilibrium; charge balance; hydronium; Ka; water autoionization
+- [Coupled diprotic acid equilibria](physical/diprotic-equilibrium.md) — polyprotic; coupled equilibrium; speciation; electroneutrality
+- [Propagation of correlated standard uncertainty](analytical/combined-uncertainty.md) — uncertainty propagation; covariance; sensitivity coefficients; combined uncertainty
