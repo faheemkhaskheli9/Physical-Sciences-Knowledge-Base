@@ -8,3 +8,5 @@
 - [OpenStax University Physics Vol. 2 §5.3](https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law) — Electrostatic fields and superposition; checked 2026-12-30.
 - [OpenStax University Physics Vol. 2 Ch. 3](https://openstax.org/books/university-physics-volume-2/pages/3-summary) — Reversible adiabatic ideal-gas process; checked 2026-12-30.
 - [OpenStax University Physics Vol. 2 §11.3](https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field) — Charged particle motion in a uniform magnetic field; checked 2026-12-30.
+- [OpenStax University Physics Vol. 2 Ch. 1](https://openstax.org/books/university-physics-volume-2/pages/1-summary) — foundational concept; checked 2026-12-30; independent review pending.
+- [OpenStax University Physics Vol. 1 §14.6](https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation) — foundational concept; checked 2026-12-30; independent review pending.

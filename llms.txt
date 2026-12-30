@@ -2,8 +2,8 @@
 
 > Domain catalog; consult the full source and domain guidance before relying on facts.
 
-- [chemistry](chemistry/README.md): imported from Chemistry-Knowledge-Base (25 tracked files).
-- [physics](physics/README.md): draft; mechanics, waves, electromagnetism and thermodynamics.
+- [chemistry](chemistry/README.md): draft; general, organic, inorganic, analytical and computational chemistry.
+- [physics](physics/README.md): draft; mechanics, waves, electromagnetism, thermodynamics, heat transfer and ideal fluid flow.
 - [astronomy](astronomy/README.md): draft; elliptical orbits and stellar lifetime scaling.
 - [earth-science](earth-science/README.md): draft; radiative balance and hydrostatic atmosphere.
 - [materials-science](materials-science/README.md): draft; thermal expansion and diffusion.

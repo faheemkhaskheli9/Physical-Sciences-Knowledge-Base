@@ -12,7 +12,9 @@
 - [x] Add 1D collisions and finite-difference wave propagation.
 - [x] Add point-charge electrostatics and reversible adiabatic processes.
 - [x] Add uniform magnetic-field particle motion.
-- [ ] Expand physics: heat transfer, fluid dynamics and multidimensional mechanics.
+- [x] Add steady slab conduction and ideal fluid continuity/Bernoulli models.
+- [x] Add computational chemistry graph descriptors, benchmark splits and infinite-well models.
+- [ ] Expand physics with multidimensional mechanics and nonideal transport.
 - [x] Start astronomy with Keplerian orbits and stellar scaling.
 - [x] Start Earth science with planetary energy balance.
 - [x] Start materials science with expansion and diffusion; expand Earth science with hydrostatic atmosphere.
