@@ -5,7 +5,7 @@ A consolidated knowledge base for humans and AI agents.
 ## Domains
 
 - [chemistry](chemistry/README.md): imported from Chemistry-Knowledge-Base (25 tracked files).
-- [physics](physics/README.md): draft; initial mechanics topic and model.
+- [physics](physics/README.md): draft; oscillators, Newtonian orbits and standalone models.
 - [astronomy](astronomy/README.md): planned; Planned domain.
 - [earth-science](earth-science/README.md): planned; Planned domain.
 - [materials-science](materials-science/README.md): planned; Planned domain.

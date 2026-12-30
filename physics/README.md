@@ -6,10 +6,10 @@ Draft educational coverage; not independently reviewed.
 - [Agent guide](AGENTS.md)
 - [Sources](SOURCES.md)
 
-Run the standalone model and tests:
+Run a standalone model and tests (from this domain):
 
 ```sh
-cd simulations/harmonic-oscillator
+cd simulations/harmonic-oscillator  # or simulations/newtonian-orbits
 python simulation.py
 python -m unittest -v
 ```
