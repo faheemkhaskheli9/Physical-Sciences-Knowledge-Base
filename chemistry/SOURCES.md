@@ -9,3 +9,9 @@
 | [OpenStax Chemistry 2e](https://openstax.org/books/chemistry-2e/pages/1-introduction) | Optional independent reading | Respect usage and redistribution terms; link only, do not ingest or copy textbook material |
 
 For any data claim record the identifier, source record, retrieval date, experimental or predicted status, conditions, units, uncertainty and usage rights. Do not silently merge different measurement methods or chemical forms.
+
+## Computational chemistry additions
+
+- [RDKit introductory documentation](https://rdkit.org/docs/GettingStartedInPython.html) — Molecular graph topology descriptors; foundational concept, checked 2026-12-30. Independent review pending.
+- [scikit-learn GroupShuffleSplit](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html) — Grouped molecular benchmark splits; foundational concept, checked 2026-12-30. Independent review pending.
+- [OpenStax University Physics Vol. 3 §7.4](https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box) — Quantum particle in an infinite well; foundational concept, checked 2026-12-30. Independent review pending.

@@ -31,7 +31,10 @@ class KnowledgeBaseTests(unittest.TestCase):
                                 ("cubic unit cells packing fraction", "cubic-unit-cells"),
                                 ("monoprotic acid charge balance", "monoprotic-acid-equilibrium"),
                                 ("diprotic coupled equilibrium", "diprotic-equilibrium"),
-                                ("correlated combined uncertainty covariance", "combined-uncertainty")]:
+                                ("correlated combined uncertainty covariance", "combined-uncertainty"),
+                                ("molecular graph topology descriptors", "molecular-graph-descriptors"),
+                                ("grouped molecular benchmark splits", "grouped-benchmark-split"),
+                                ("quantum particle infinite well", "quantum-infinite-well")]:
             with self.subTest(query=query):
                 self.assertIn(expected, [r["id"] for _, r in kb.search(query)[:3]])
         self.assertEqual(kb.search("zzzznotachemistryterm"), [])

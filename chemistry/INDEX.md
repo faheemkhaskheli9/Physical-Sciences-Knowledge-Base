@@ -26,3 +26,6 @@ All topics are draft study notes.
 - [Monoprotic acid equilibrium and charge balance](physical/monoprotic-acid-equilibrium.md) — acid equilibrium; charge balance; hydronium; Ka; water autoionization
 - [Coupled diprotic acid equilibria](physical/diprotic-equilibrium.md) — polyprotic; coupled equilibrium; speciation; electroneutrality
 - [Propagation of correlated standard uncertainty](analytical/combined-uncertainty.md) — uncertainty propagation; covariance; sensitivity coefficients; combined uncertainty
+- [Molecular graph topology descriptors](computational/molecular-graph-descriptors.md) — molecular graph; descriptor; topology; degree; cycle rank
+- [Grouped molecular benchmark splits](computational/grouped-benchmark-split.md) — benchmark split; leakage; grouped validation; reproducibility
+- [Quantum particle in an infinite well](computational/quantum-infinite-well.md) — quantum; particle in a box; wavefunction; energy levels

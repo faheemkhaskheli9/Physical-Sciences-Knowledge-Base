@@ -12,6 +12,7 @@
 - [x] Add explicit functional-group motifs and ideal cubic unit-cell geometry.
 - [ ] Expand organic and inorganic: broader functional-group classification, crystal defects and solid-state bonding.
 - [ ] Expand analytical and environmental chemistry, water quality and sustainability; distinguish regulatory thresholds from general chemistry.
-- [ ] Build computational chemistry learning modules: molecular representation, descriptor validation, benchmark splits, uncertainty, quantum and simulation basics.
+- [x] Add toy molecular graph descriptors, grouped benchmark splits and quantum infinite-well basics.
+- [ ] Extend computational chemistry with real descriptor validation, uncertainty and simulation methods.
 - [ ] Add source-record-level references to individual claims and independent review before promoting drafts.
 - [ ] Extend search evaluation and source/link freshness checks.
